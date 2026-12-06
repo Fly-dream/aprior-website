@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Aprior</title>
+    <meta
+      name="description"
+      content="Aprior reads statements and receipts, gathers transactions into one budget, and answers questions about your spending."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="nav">
+        <a class="wordmark" href="#top">Aprior</a>
+        <nav class="section-nav" aria-label="Page">
+          <a href="#how">How it works</a>
+          <span aria-hidden="true">·</span>
+          <a href="#spending">Spending</a>
+          <span aria-hidden="true">·</span>
+          <a href="#goals">Goals</a>
+          <span aria-hidden="true">·</span>
+          <a href="#later">Later</a>
+        </nav>
+        <a class="mail-link" href="mailto:hi@aprior.ai">
+          hi@aprior.ai
+          <img src="assets/arrow-header.svg" width="18" height="18" alt="" />
+        </a>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-layout">
+          <div class="hero-copy">
+            <p class="kicker">
+              <span class="kicker-mark" aria-hidden="true"></span>
+              Financial time machine
+            </p>
+            <h1>A personal assistant for your money</h1>
+            <p class="lede">
+              Aprior reads statements and receipts, gathers transactions into one budget, and sorts them into categories. You can talk to the assistant about your spending. It shows where the money goes and how much you can cut in each category.
+            </p>
+            <a class="button" href="mailto:hi@aprior.ai">
+              Email hi@aprior.ai
+              <img src="assets/arrow-button.svg" width="18" height="18" alt="" />
+            </a>
+          </div>
+
+          <figure class="preview">
+            <div class="panel">
+              <div class="panel-bar">
+                <div class="panel-title">
+                  <span class="icon-tile">
+                    <img src="assets/budget-grid.svg" width="18" height="18" alt="" />
+                  </span>
+                  Budget overview
+                </div>
+                <span class="chip">This month</span>
+              </div>
+              <div class="panel-body">
+                <div class="spend-head">
+                  <div>
+                    <p class="eyebrow">Total spending</p>
+                    <p class="metric">$2,486.30</p>
+                  </div>
+                  <p class="delta">↘&nbsp;&nbsp;8.4% vs last month</p>
+                </div>
+                <div class="chart">
+                  <img src="assets/spending-trend.svg" width="550" height="126" alt="" />
+                  <div class="axis" aria-hidden="true">
+                    <span>01</span><span>05</span><span>10</span><span>15</span><span>20</span><span>25</span><span>30</span>
+                  </div>
+                </div>
+                <div class="tx-list">
+                  <div class="tx-head">
+                    <span>Recent transactions</span>
+                    <span>Category</span>
+                  </div>
+                  <div class="tx">
+                    <div class="tx-name">
+                      <span class="icon-tile icon-tile-soft">
+                        <img src="assets/groceries.svg" width="18" height="18" alt="" />
+                      </span>
+                      Groceries
+                    </div>
+                    <div class="tx-meta">
+                      <span>$84.20</span>
+                      <span class="tag">Food &amp; drink</span>
+                    </div>
+                  </div>
+                  <div class="tx">
+                    <div class="tx-name">
+                      <span class="icon-tile icon-tile-soft">
+                        <img src="assets/train.svg" width="18" height="18" alt="" />
+                      </span>
+                      Train fare
+                    </div>
+                    <div class="tx-meta">
+                      <span>$16.50</span>
+                      <span class="tag">Transport</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <figcaption>
+              <span>Fig. 01&nbsp;&nbsp;/&nbsp;&nbsp;Budget overview</span>
+              <span>Illustrative data</span>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="how" id="how">
+        <div class="section-inner">
+          <p class="section-kicker">01&nbsp;&nbsp;/&nbsp;&nbsp;How it works</p>
+          <h2>Your transactions in one place</h2>
+          <div class="cards">
+            <article class="card">
+              <div class="card-top">
+                <span class="icon-tile icon-tile-feature">
+                  <img src="assets/sources.svg" width="22" height="22" alt="" />
+                </span>
+                <span class="card-index">/ 01</span>
+              </div>
+              <h3>Sources</h3>
+              <p>You upload statements, receipts, and other documents that contain spending. Aprior reads them and gathers transactions from those sources into one history.</p>
+            </article>
+            <article class="card">
+              <div class="card-top">
+                <span class="icon-tile icon-tile-feature">
+                  <img src="assets/budget.svg" width="22" height="22" alt="" />
+                </span>
+                <span class="card-index">/ 02</span>
+              </div>
+              <h3>Budget</h3>
+              <p>Income and expenses come together in one budget. Each transaction has a category.</p>
+            </article>
+            <article class="card" id="goals">
+              <div class="card-top">
+                <span class="icon-tile icon-tile-feature">
+                  <img src="assets/goals.svg" width="22" height="22" alt="" />
+                </span>
+                <span class="card-index">/ 03</span>
+              </div>
+              <h3>Goals</h3>
+              <p>You can set a goal to cut spending, or another goal of your own, and watch how it moves.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="spending" id="spending">
+        <div class="split">
+          <div class="split-copy">
+            <p class="section-kicker">02&nbsp;&nbsp;/&nbsp;&nbsp;Spending</p>
+            <h2>Ask the assistant about your spending</h2>
+            <p>
+              You can write in your own words. It looks at your transactions and answers how much you can cut in different categories. The amounts come from the documents you uploaded, not from generic examples.
+            </p>
+          </div>
+          <figure class="preview">
+            <div class="panel">
+              <div class="panel-bar">
+                <div class="panel-title">
+                  <span class="icon-tile icon-tile-feature">
+                    <img src="assets/sparkle.svg" width="19" height="19" alt="" />
+                  </span>
+                  Aprior assistant
+                </div>
+                <span class="caption-label">Example conversation</span>
+              </div>
+              <div class="chat">
+                <p class="user-bubble">Where could I cut back this month?</p>
+                <p class="who">Aprior</p>
+                <p class="reply">Based on this month’s transactions, you could cut about $75 across two categories.</p>
+                <div class="breakdown">
+                  <div class="row"><span>Dining out</span><span class="amount">$45</span></div>
+                  <div class="row"><span>Subscriptions</span><span class="amount">$30</span></div>
+                </div>
+              </div>
+            </div>
+            <figcaption>
+              <span>Fig. 02&nbsp;&nbsp;/&nbsp;&nbsp;The assistant</span>
+              <span>Illustrative data</span>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="later" id="later">
+        <div class="later-card">
+          <div class="later-copy">
+            <p class="section-kicker">03&nbsp;&nbsp;/&nbsp;&nbsp;Later</p>
+            <h2>Later, the assistant will compare decisions</h2>
+            <p>These questions are still ahead. They are about what to do with your own money:</p>
+          </div>
+          <div class="later-list">
+            <p class="section-kicker">Future comparisons</p>
+            <ul>
+              <li>
+                <span class="icon-tile icon-tile-later">
+                  <img src="assets/housing.svg" width="17" height="17" alt="" />
+                </span>
+                take a mortgage or rent a home
+              </li>
+              <li>
+                <span class="icon-tile icon-tile-later">
+                  <img src="assets/car.svg" width="17" height="17" alt="" />
+                </span>
+                lease a car, rent one, or buy it with cash
+              </li>
+              <li>
+                <span class="icon-tile icon-tile-later">
+                  <img src="assets/loan.svg" width="17" height="17" alt="" />
+                </span>
+                pay off a loan or put the same amount into a deposit
+              </li>
+            </ul>
+            <p class="later-note">The comparison will be calculated from your numbers.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div>
+          <p class="wordmark">Aprior</p>
+          <p>Aprior reads your documents, keeps the budget, and answers questions about your spending.</p>
+        </div>
+        <a class="mail-link" href="mailto:hi@aprior.ai">
+          hi@aprior.ai
+          <img src="assets/arrow-footer.svg" width="18" height="18" alt="" />
+        </a>
+      </div>
+    </footer>
+  </body>
+</html>
