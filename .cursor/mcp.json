@@ -1,0 +1,21 @@
+{
+  "mcpServers": {
+    "spaceship-hosting": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://server704.shared.spaceship.host/mcp",
+        "--transport",
+        "http-only",
+        "--header-command",
+        "${workspaceFolder}/scripts/spaceship-hosting-headers.sh",
+        "--no-oauth"
+      ]
+    },
+    "spaceship": {
+      "url": "https://mcp.spaceship.com/mcp"
+    }
+  }
+}

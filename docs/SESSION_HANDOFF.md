@@ -1,0 +1,12 @@
+# Session handoff
+
+## Current
+**Aprior project landing** (2026-12-23). The page explains the product in the light app style and no longer shows app screens. Google Play listing `com.financialtimemachine.mobile` returned Not Found; a Play testing URL exists. No public App Store listing was found by bundle id.
+
+Plan: [docs/plans/aprior-ai-site.md](plans/aprior-ai-site.md)
+
+Local preview: `python3 -m http.server 4173`
+
+The rebuilt page is not published yet. Live `aprior.ai` is on Spaceship shared hosting.
+
+MCP: project `.cursor/mcp.json` defines `spaceship-hosting` (token from `~/.aprior/hosting.env`) and `spaceship` (OAuth).
