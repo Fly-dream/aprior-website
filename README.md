@@ -1,6 +1,32 @@
 # Aprior
 
-Public page for [aprior.ai](https://aprior.ai). One static page from the desktop landing frame. The only public address is hi@aprior.ai.
+Public page for [aprior.ai](https://aprior.ai). This folder is the site project only.
+
+The page explains Aprior as a personal financial AI assistant: it gathers transactions from different places, analyzes spending, suggests cuts, and tracks the budget and goals. The visual style follows the light mobile app. The page does not embed app screens.
+
+Download buttons:
+
+- Google Play: `https://play.google.com/store/apps/details?id=com.financialtimemachine.mobile`
+- App Store: the public listing was not found by bundle id `com.financialtimemachine.mobile` on 2026-12-23
+
+The public contact address is hi@aprior.ai.
+
+## Local preview
+
+```bash
+python3 -m http.server 4173
+```
+
+Open `http://127.0.0.1:4173`.
+
+## Spaceship MCP
+
+This project connects two Spaceship MCP servers from `.cursor/mcp.json`:
+
+- `spaceship-hosting` — shared hosting files for `aprior.ai`. The access token stays in `~/.aprior/hosting.env` and is read by `scripts/spaceship-hosting-headers.sh`. Do not put the token in git.
+- `spaceship` — Spaceship account MCP for domains. Sign in with OAuth when the editor asks.
+
+After changing MCP config, reload MCP servers in the editor. Hosting token expiry is shown in Hosting Manager → Manage → Access.
 
 ## DNS
 
