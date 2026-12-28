@@ -11,6 +11,12 @@ Download buttons:
 
 The public contact address is hi@aprior.ai.
 
+Legal pages:
+
+- Terms of service: `https://aprior.ai/terms/`
+- Privacy policy: `https://aprior.ai/privacy/`
+- Delete account: `https://aprior.ai/delete-account/`
+
 ## Local preview
 
 ```bash
