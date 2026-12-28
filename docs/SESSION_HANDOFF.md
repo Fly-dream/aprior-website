@@ -1,6 +1,9 @@
 # Session handoff
 
 ## Current
+**T166 closed-test readiness** (2026-12-28). Delete-account copy points to Account. Privacy notes reported AI answers. Mail relay is `mail/send.php`. Plan: [docs/plans/t166-play-readiness.md](plans/t166-play-readiness.md). Live Spaceship deploy is still pending.
+
+## Prior
 **Terms of service** (2026-12-28). Live page `https://aprior.ai/terms/` plus visible legal links on the landing page and legal pages. Plan: [docs/plans/terms-of-service.md](plans/terms-of-service.md). Checklist: [manual_qa_terms_of_service_checklist.md](../manual_qa_terms_of_service_checklist.md).
 
 ## Prior
