@@ -14,3 +14,7 @@ MCP: project `.cursor/mcp.json` defines `spaceship-hosting` (token from `~/.apri
 ## Aprior T162 · 2026-12-27
 
 See [implementation and verification](plans/aprior-unified.md) for rollout order and open checks.
+
+## T163
+
+The live host runs PHP under aprior.ai. See docs/plans/android-test.md for the private volunteer export and deletion process.
