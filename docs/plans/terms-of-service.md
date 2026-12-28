@@ -13,7 +13,7 @@ Publish a public Terms of service page for store registration and show legal lin
 
 ## Done
 
-Added `/terms/` and visible Terms of service, Privacy policy and Delete account links on the landing page and legal pages. Local Chromium checks passed on desktop and 390px.
+Added `/terms/` and visible Terms of service, Privacy policy and Delete account links on the landing page and legal pages. Local Chromium checks passed on desktop and 390px. Live `https://aprior.ai/terms/` returns 200, and the homepage footer opens that page.
 
 ## Not done / deferred
 

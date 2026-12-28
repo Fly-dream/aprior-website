@@ -1,7 +1,7 @@
 # Session handoff
 
 ## Current
-**Terms of service** (2026-12-28). Public page `/terms/` plus visible legal links on the landing page and legal pages. Plan: [docs/plans/terms-of-service.md](plans/terms-of-service.md). Checklist: [manual_qa_terms_of_service_checklist.md](../manual_qa_terms_of_service_checklist.md).
+**Terms of service** (2026-12-28). Live page `https://aprior.ai/terms/` plus visible legal links on the landing page and legal pages. Plan: [docs/plans/terms-of-service.md](plans/terms-of-service.md). Checklist: [manual_qa_terms_of_service_checklist.md](../manual_qa_terms_of_service_checklist.md).
 
 ## Prior
 **Aprior project landing** (2026-12-23). The page explains the product in the light app style and no longer shows app screens. Google Play listing `com.financialtimemachine.mobile` returned Not Found; a Play testing URL exists. No public App Store listing was found by bundle id.
