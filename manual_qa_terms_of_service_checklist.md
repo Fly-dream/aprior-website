@@ -27,6 +27,16 @@ Summary: Valid. The Terms page uses the same light account layout as the other l
 | Testing page shows Terms and Privacy in the header, consent text and footer | Pass |
 | Delete-account footer shows Terms of service | Pass |
 
+## Live host · 2026-12-28
+
+| Check | Result |
+| --- | --- |
+| `https://aprior.ai/terms/` returns 200 | Pass |
+| `https://www.aprior.ai/terms/` returns 200 | Pass |
+| Homepage footer shows Terms of service, Privacy policy, Delete account | Pass |
+| Footer Terms link opens the live Terms page | Pass |
+| Privacy page links to Terms of service | Pass |
+
 ## Notes
 
-Physical Safari remains unverified. Live host check follows deployment.
+Physical Safari remains unverified.
